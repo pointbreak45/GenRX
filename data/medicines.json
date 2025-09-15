@@ -1,0 +1,112 @@
+[
+  {
+    "brand_name": "Augmentin 625",
+    "generic_name": "Amoxicillin + Clavulanic Acid",
+    "strength": "625 mg",
+    "form": "tablet",
+    "jan_aushadhi_price": 12.50,
+    "sample_branded_price": 89.00,
+    "sources": ["https://janaushadhi.gov.in", "https://cdsco.gov.in"],
+    "notes": "Broad-spectrum antibiotic for bacterial infections",
+    "interactions": ["warfarin", "oral contraceptives"]
+  },
+  {
+    "brand_name": "Crocin",
+    "generic_name": "Paracetamol",
+    "strength": "500 mg",
+    "form": "tablet",
+    "jan_aushadhi_price": 2.50,
+    "sample_branded_price": 15.00,
+    "sources": ["https://janaushadhi.gov.in"],
+    "notes": "Pain reliever and fever reducer",
+    "interactions": ["alcohol", "warfarin"]
+  },
+  {
+    "brand_name": "Pantop",
+    "generic_name": "Pantoprazole",
+    "strength": "40 mg",
+    "form": "tablet",
+    "jan_aushadhi_price": 8.75,
+    "sample_branded_price": 45.00,
+    "sources": ["https://janaushadhi.gov.in"],
+    "notes": "Proton pump inhibitor for acid reflux",
+    "interactions": ["clopidogrel", "digoxin"]
+  },
+  {
+    "brand_name": "Glycomet",
+    "generic_name": "Metformin",
+    "strength": "500 mg",
+    "form": "tablet",
+    "jan_aushadhi_price": 6.25,
+    "sample_branded_price": 35.00,
+    "sources": ["https://janaushadhi.gov.in"],
+    "notes": "Anti-diabetic medication for Type 2 diabetes",
+    "interactions": ["alcohol", "contrast agents"]
+  },
+  {
+    "brand_name": "Atorva",
+    "generic_name": "Atorvastatin",
+    "strength": "10 mg",
+    "form": "tablet",
+    "jan_aushadhi_price": 15.00,
+    "sample_branded_price": 78.00,
+    "sources": ["https://janaushadhi.gov.in"],
+    "notes": "Cholesterol-lowering medication",
+    "interactions": ["grapefruit juice", "cyclosporine"]
+  },
+  {
+    "brand_name": "Amlodac",
+    "generic_name": "Amlodipine",
+    "strength": "5 mg",
+    "form": "tablet",
+    "jan_aushadhi_price": 4.50,
+    "sample_branded_price": 28.00,
+    "sources": ["https://janaushadhi.gov.in"],
+    "notes": "Calcium channel blocker for hypertension",
+    "interactions": ["grapefruit juice", "simvastatin"]
+  },
+  {
+    "brand_name": "Azithral",
+    "generic_name": "Azithromycin",
+    "strength": "500 mg",
+    "form": "tablet",
+    "jan_aushadhi_price": 18.00,
+    "sample_branded_price": 95.00,
+    "sources": ["https://janaushadhi.gov.in"],
+    "notes": "Macrolide antibiotic for bacterial infections",
+    "interactions": ["antacids", "warfarin"]
+  },
+  {
+    "brand_name": "Combiflam",
+    "generic_name": "Ibuprofen + Paracetamol",
+    "strength": "400mg + 325mg",
+    "form": "tablet",
+    "jan_aushadhi_price": 5.75,
+    "sample_branded_price": 32.00,
+    "sources": ["https://janaushadhi.gov.in"],
+    "notes": "Anti-inflammatory and pain reliever combination",
+    "interactions": ["aspirin", "ACE inhibitors"]
+  },
+  {
+    "brand_name": "Telma",
+    "generic_name": "Telmisartan",
+    "strength": "40 mg",
+    "form": "tablet",
+    "jan_aushadhi_price": 12.00,
+    "sample_branded_price": 68.00,
+    "sources": ["https://janaushadhi.gov.in"],
+    "notes": "Angiotensin receptor blocker for hypertension",
+    "interactions": ["potassium supplements", "lithium"]
+  },
+  {
+    "brand_name": "Omnacortil",
+    "generic_name": "Prednisolone",
+    "strength": "10 mg",
+    "form": "tablet",
+    "jan_aushadhi_price": 7.25,
+    "sample_branded_price": 38.00,
+    "sources": ["https://janaushadhi.gov.in"],
+    "notes": "Corticosteroid for inflammation and immune suppression",
+    "interactions": ["NSAIDs", "vaccines"]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Jan Aushadhi Store - Connaught Place",
+    "address": "Block A, Connaught Place, New Delhi, 110001",
+    "latitude": 28.6328,
+    "longitude": 77.2197,
+    "phone": "+91-11-23412345",
+    "type": "jan_aushadhi",
+    "stock": ["Paracetamol", "Metformin", "Amlodipine"]
+  },
+  {
+    "name": "Jan Aushadhi Store - Lajpat Nagar",
+    "address": "Central Market, Lajpat Nagar, New Delhi, 110024",
+    "latitude": 28.5667,
+    "longitude": 77.2431,
+    "phone": "+91-11-26924567",
+    "type": "jan_aushadhi",
+    "stock": ["Atorvastatin", "Pantoprazole", "Azithromycin"]
+  },
+  {
+    "name": "HealthPlus Pharmacy",
+    "address": "Sector 18, Noida, Uttar Pradesh, 201301",
+    "latitude": 28.5706,
+    "longitude": 77.3272,
+    "phone": "+91-120-4567890",
+    "type": "pharmacy",
+    "stock": ["Amoxicillin + Clavulanic Acid", "Ibuprofen + Paracetamol"]
+  },
+  {
+    "name": "Jan Aushadhi Store - Karol Bagh",
+    "address": "Ajmal Khan Road, Karol Bagh, New Delhi, 110005",
+    "latitude": 28.6507,
+    "longitude": 77.1925,
+    "phone": "+91-11-25781234",
+    "type": "jan_aushadhi",
+    "stock": ["Telmisartan", "Prednisolone", "Paracetamol"]
+  },
+  {
+    "name": "MedLife Pharmacy",
+    "address": "DLF Phase 1, Gurgaon, Haryana, 122002",
+    "latitude": 28.4744,
+    "longitude": 77.1040,
+    "phone": "+91-124-4567890",
+    "type": "pharmacy",
+    "stock": ["Metformin", "Atorvastatin", "Amlodipine"]
+  }
+]
